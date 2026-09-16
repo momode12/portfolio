@@ -215,6 +215,39 @@ export const educations: EducationItem[] = [
       },
     },
   },
+    {
+    id: "ai-certification",
+    icon: Brain,
+    color: "text-indigo-500",
+    gradientFrom: "from-indigo-500",
+    gradientTo: "to-indigo-600",
+    translations: {
+      fr: {
+        title: "Formation certifiante en Intelligence Artificielle",
+        institution: "Ingedata & Orange Digital Center Madagascar",
+        period: "17 Août 2026 - 2 Octobre 2026",
+        description:
+          "Formation certifiante intensive en intelligence artificielle, organisée par Orange Digital Center Madagascar et Ingedata, à la suite de la participation de l'équipe de l'ENI Fianarantsoa à l'Ideathon Orange Ainga Data. Formation axée sur des cas d'usage réels en data et en intelligence artificielle.",
+        mention: "Formation en cours",
+      },
+      en: {
+        title: "Certified Training in Artificial Intelligence",
+        institution: "Ingedata & Orange Digital Center Madagascar",
+        period: "August 17, 2026 - October 2, 2026",
+        description:
+          "Intensive certified training in artificial intelligence, organized by Orange Digital Center Madagascar and Ingedata, following the participation of the ENI Fianarantsoa team in the Orange Ainga Data Ideathon. Training focused on real-world use cases in data and artificial intelligence.",
+        mention: "In progress",
+      },
+      de: {
+        title: "Zertifizierte Ausbildung in Künstlicher Intelligenz",
+        institution: "Ingedata & Orange Digital Center Madagaskar",
+        period: "17. August 2026 - 2. Oktober 2026",
+        description:
+          "Intensive zertifizierte Ausbildung in künstlicher Intelligenz, organisiert von Orange Digital Center Madagaskar und Ingedata, nach der Teilnahme des Teams der ENI Fianarantsoa am Orange Ainga Data Ideathon. Die Ausbildung konzentriert sich auf reale Anwendungsfälle in den Bereichen Daten und künstliche Intelligenz.",
+        mention: "Ausbildung läuft",
+      },
+    },
+  },
   {
     id: "robotics",
     icon: Brain,
