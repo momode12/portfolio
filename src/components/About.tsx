@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Download, GraduationCap, ChevronRight } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import profilePic from "../assets/project/soutenance.jpg";
-import cvFile from "../assets/CV/CV_HERITIANA_Julien_Data_Scientist.pdf";
+import cvFile from "../assets/CV/CV_Julien_Heritiana_Data&IA.pdf";
 import { expertises, socialLinks, aboutTexts } from "../data/aboutData";
 import { useLanguage } from "../context/useLanguage";
 import { fadeInLeft, fadeInRight, buttonHover } from "../lib/animations";
