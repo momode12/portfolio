@@ -195,21 +195,21 @@ export const educations: EducationItem[] = [
       fr: {
         title: "Master 2 - Gouvernance et Ingénierie des Données (GID)",
         institution: "Ecole Nationale d'Informatique Fianarantsoa (ENI)",
-        period: "2025 à Présent",
+        period: "2026",
         description:
           "Master orienté en IA, big data, data science et gouvernance des données.",
       },
       en: {
         title: "Master's 2 - Data Governance and Engineering (GID)",
         institution: "National School of Computer Science Fianarantsoa (ENI)",
-        period: "2025 to Present",
+        period: "2026",
         description:
           "Master's program focused on AI, big data, data science and data governance.",
       },
       de: {
         title: "Master 2 - Datenverwaltung und -technik (GID)",
         institution: "Nationale Hochschule für Informatik Fianarantsoa (ENI)",
-        period: "2025 bis heute",
+        period: "2026",
         description:
           "Masterstudiengang mit Schwerpunkt auf KI, Big Data, Data Science und Datenverwaltung.",
       },

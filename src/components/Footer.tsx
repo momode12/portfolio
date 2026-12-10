@@ -1,7 +1,7 @@
 import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import emailjs from "emailjs-com";
-import { Send, CheckCircle, AlertCircle } from "lucide-react";
+import { Send, CheckCircle, AlertCircle, Phone } from "lucide-react";
 import { contactInfos, copyrightText, footerTexts } from "../data/dataFooter";
 import { useLanguage } from "../context/useLanguage";
 import { fadeInDown, fadeInUp } from "../lib/animations";
@@ -195,7 +195,7 @@ resize-none"
           {infos.map(({ icon: Icon, value }, i) => (
             <div key={i} className="flex flex-col items-center">
               <Icon className="w-6 h-6 text-brand-500 mb-2" />
-              <p>{value}</p>
+              <p className={Icon === Phone ? "font-bold" : ""}>{value}</p>
             </div>
           ))}
         </motion.div>

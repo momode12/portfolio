@@ -6,17 +6,17 @@ import type { ContactInfo } from "../types/contact";
 export const contactInfos: Record<Language, ContactInfo[]> = {
   fr: [
     { icon: Mail, label: "Email", value: "heritianajulien12@gmail.com" },
-    { icon: Phone, label: "Téléphone", value: "+261 34 40 925 49" },
+    { icon: Phone, label: "Téléphone", value: "+261 37 96 812 58" },
     { icon: MapPin, label: "Adresse", value: "Antananarivo, Madagascar" },
   ],
   en: [
     { icon: Mail, label: "Email", value: "heritianajulien12@gmail.com" },
-    { icon: Phone, label: "Phone", value: "+261 34 40 925 49" },
+    { icon: Phone, label: "Phone", value: "+261 37 96 812 58" },
     { icon: MapPin, label: "Address", value: "Antananarivo, Madagascar" },
   ],
   de: [
     { icon: Mail, label: "E-Mail", value: "heritianajulien12@gmail.com" },
-    { icon: Phone, label: "Telefon", value: "+261 34 40 925 49" },
+    { icon: Phone, label: "Telefon", value: "+261 37 96 812 58" },
     { icon: MapPin, label: "Adresse", value: "Antananarivo, Madagaskar" },
   ],
 };

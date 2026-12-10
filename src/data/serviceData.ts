@@ -66,7 +66,6 @@ export const services: ServiceItem[] = [
         description:
           "Conception, optimisation et sécurisation de bases de données relationnelles et NoSQL.",
         features: [
-          "Modélisation relationnelle (Merise, UML)",
           "PostgreSQL, MySQL, MongoDB",
           "Optimisation des requêtes et des performances",
           "Gestion des accès, transactions et intégrité des données",
@@ -78,7 +77,6 @@ export const services: ServiceItem[] = [
         description:
           "Design, optimization and security of relational and NoSQL databases.",
         features: [
-          "Relational modeling (Merise, UML)",
           "PostgreSQL, MySQL, MongoDB",
           "Query and performance optimization",
           "Access management, transactions and data integrity",
@@ -90,7 +88,6 @@ export const services: ServiceItem[] = [
         description:
           "Entwurf, Optimierung und Absicherung relationaler und NoSQL-Datenbanken.",
         features: [
-          "Relationale Modellierung (Merise, UML)",
           "PostgreSQL, MySQL, MongoDB",
           "Optimierung von Abfragen und Performance",
           "Zugriffsverwaltung, Transaktionen und Datenintegrität",
@@ -113,7 +110,7 @@ export const services: ServiceItem[] = [
         features: [
           "Frontend : React.js, TypeScript, JavaScript, Tailwind CSS, HTML / CSS",
           "Mobile : React Native (Android & iOS)",
-          "Backend API REST : Node.js / Express, Flask (Python)",
+          "Backend API REST : Node.js / Express, Flask et FastAPI (Python)",
           "Architecture claire et code maintenable",
           "Connexion sécurisée aux bases de données et aux API",
         ],
@@ -125,7 +122,7 @@ export const services: ServiceItem[] = [
         features: [
           "Frontend: React.js, TypeScript, JavaScript, Tailwind CSS, HTML / CSS",
           "Mobile: React Native (Android & iOS)",
-          "REST API backend: Node.js / Express, Flask (Python)",
+          "REST API backend: Node.js / Express, Flask and FastAPI (Python)",
           "Clear architecture and maintainable code",
           "Secure connections to databases and APIs",
         ],
@@ -137,7 +134,7 @@ export const services: ServiceItem[] = [
         features: [
           "Frontend: React.js, TypeScript, JavaScript, Tailwind CSS, HTML / CSS",
           "Mobil: React Native (Android & iOS)",
-          "REST-API-Backend: Node.js / Express, Flask (Python)",
+          "REST-API-Backend: Node.js / Express, Flask und FastAPI (Python)",
           "Klare Architektur und wartbarer Code",
           "Sichere Anbindung an Datenbanken und APIs",
         ],
@@ -163,6 +160,7 @@ export const services: ServiceItem[] = [
           "5. Évaluation et interprétation des modèles",
           "6. Optimisation et tuning des hyperparamètres",
           "7. Mise en production et monitoring des solutions IA",
+          "Automatisation des workflows RAG et des systèmes multi-agents",
         ],
       },
       en: {
@@ -177,6 +175,7 @@ export const services: ServiceItem[] = [
           "5. Model evaluation and interpretation",
           "6. Hyperparameter optimization and tuning",
           "7. Production deployment and monitoring of AI solutions",
+          "Automation of RAG workflows and multi-agent systems",
         ],
       },
       de: {
@@ -191,6 +190,7 @@ export const services: ServiceItem[] = [
           "5. Bewertung und Interpretation der Modelle",
           "6. Optimierung und Tuning der Hyperparameter",
           "7. Produktivsetzung und Monitoring von KI-Lösungen",
+          "Automatisierung von RAG-Workflows und Multi-Agenten-Systemen",
         ],
       },
     },
@@ -207,7 +207,7 @@ export const services: ServiceItem[] = [
         description:
           "Mise en place de solutions d'analyse et de visualisation pour le pilotage et la prise de décision.",
         features: [
-          "Tableaux de bord interactifs avec Power BI",
+          "Tableaux de bord interactifs avec Apache Superset",
           "Définition et suivi des indicateurs clés (KPI)",
           "Analyse descriptive, exploratoire et prédictive",
           "Valorisation et storytelling des données métier",
@@ -219,7 +219,7 @@ export const services: ServiceItem[] = [
         description:
           "Implementation of analysis and visualization solutions for steering and decision-making.",
         features: [
-          "Interactive dashboards with Power BI",
+          "Interactive dashboards with Apache Superset",
           "Definition and tracking of key performance indicators (KPIs)",
           "Descriptive, exploratory and predictive analysis",
           "Business data valorization and storytelling",
@@ -231,7 +231,7 @@ export const services: ServiceItem[] = [
         description:
           "Implementierung von Analyse- und Visualisierungslösungen für Steuerung und Entscheidungsfindung.",
         features: [
-          "Interaktive Dashboards mit Power BI",
+          "Interaktive Dashboards mit Apache Superset",
           "Definition und Verfolgung von Kennzahlen (KPIs)",
           "Deskriptive, explorative und prädiktive Analyse",
           "Wertsteigerung und Storytelling von Geschäftsdaten",

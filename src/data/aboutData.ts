@@ -14,7 +14,7 @@ export interface AboutTexts {
   surname: string;
   imageAlt: string;
   badges: {
-    student: string;
+    engineer: string;
     developer: string;
   };
   description: {
@@ -41,17 +41,17 @@ export const aboutTexts: Record<Language, AboutTexts> = {
     surname: "Julien",
     imageAlt: "HERITIANA Julien",
     badges: {
-      student: "Étudiant à l'ENI Fianarantsoa",
-      developer: "Développeur Full Stack/IA",
+      engineer: "Ingénieur en Intelligence Artificielle",
+      developer: "Data Scientist & Développeur Full Stack JS/Python",
     },
     description: {
-      intro: "Étudiant en Intelligence Artificielle combinant",
-      fullStack: "développement web full-stack",
+      intro: "Profil spécialisé en",
+      fullStack: "développement full-stack JavaScript et Python",
       dataEngineering: "science des données",
-      middle: "Je m'attache à produire des solutions techniques élégantes et performantes, avec une spécialisation en",
+      middle: "Je conçois des solutions techniques fiables, avec une expertise en",
       specializations: {
         software: "Génie Logiciel",
-        dataEng: "Data Engineering",
+        dataEng: "Data Science",
         ai: "Intelligence Artificielle",
       },
     },
@@ -66,17 +66,17 @@ export const aboutTexts: Record<Language, AboutTexts> = {
     surname: "Julien",
     imageAlt: "HERITIANA Julien",
     badges: {
-      student: "Student at ENI Fianarantsoa",
-      developer: "Full Stack/AI Developer",
+      engineer: "AI Engineer",
+      developer: "Data Scientist & Full Stack JS/Python Developer",
     },
     description: {
-      intro: "Artificial Intelligence student combining",
-      fullStack: "full-stack web development",
+      intro: "Specialized in",
+      fullStack: "JavaScript and Python full-stack development",
       dataEngineering: "data science",
-      middle: "I focus on building elegant and high-performing technical solutions, with a specialization in",
+      middle: "I build reliable technical solutions, with a focus on",
       specializations: {
         software: "Software Engineering",
-        dataEng: "Data Engineering",
+        dataEng: "Data Science",
         ai: "Artificial Intelligence",
       },
     },
@@ -91,17 +91,17 @@ export const aboutTexts: Record<Language, AboutTexts> = {
     surname: "Julien",
     imageAlt: "HERITIANA Julien",
     badges: {
-      student: "Student an der ENI Fianarantsoa",
-      developer: "Full-Stack-/KI-Entwickler",
+      engineer: "KI-Ingenieur",
+      developer: "Data Scientist & Full-Stack-Entwickler für JS/Python",
     },
     description: {
-      intro: "Student der Künstlichen Intelligenz mit Schwerpunkt",
-      fullStack: "Full-Stack-Webentwicklung",
+      intro: "Spezialisiert auf",
+      fullStack: "Full-Stack-Entwicklung mit JavaScript und Python",
       dataEngineering: "Data Science",
-      middle: "Ich lege Wert auf elegante und leistungsstarke technische Lösungen, mit einer Spezialisierung in",
+      middle: "Ich entwickle zuverlässige technische Lösungen mit Schwerpunkt auf",
       specializations: {
         software: "Softwaretechnik",
-        dataEng: "Data Engineering",
+        dataEng: "Data Science",
         ai: "Künstliche Intelligenz",
       },
     },
@@ -116,19 +116,19 @@ export const aboutTexts: Record<Language, AboutTexts> = {
 // Expertises pour le typewriter
 export const expertises: Record<Language, string[]> = {
   fr: [
-    "Développement web full-stack efficace",
-    "Ingénierie et valorisation des données",
-    "Solutions intelligentes avec IA avancée",
+    "Data Scientist — analyse et valorisation des données",
+    "Automatisation de workflows et de processus",
+    "Développement Full Stack JavaScript & Python",
   ],
   en: [
-    "Efficient full-stack web development",
-    "Data engineering and data valorization",
-    "Smart solutions with advanced AI",
+    "Data Scientist — data analysis and insights",
+    "Workflow and process automation",
+    "JavaScript & Python Full Stack Development",
   ],
   de: [
-    "Effiziente Full-Stack-Webentwicklung",
-    "Data Engineering und Datenaufbereitung",
-    "Intelligente Lösungen mit fortschrittlicher KI",
+    "Data Scientist — Datenanalyse und Erkenntnisse",
+    "Automatisierung von Workflows und Prozessen",
+    "Full-Stack-Entwicklung mit JavaScript & Python",
   ],
 };
 

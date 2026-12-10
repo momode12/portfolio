@@ -2,7 +2,7 @@ import type { Language } from "../types/common";
 
 export interface AproposTexts {
   name: string;
-  study: string;
+  role: string;
   intro: {
     before: string;
     afterName: string;
@@ -33,26 +33,26 @@ export interface AproposTexts {
 export const aproposTexts: Record<Language, AproposTexts> = {
   fr: {
     name: "HERITIANA Julien",
-    study: "Master 2 à l'ENI Fianarantsoa",
+    role: "Ingénieur en Intelligence Artificielle",
     intro: {
       before: "Je m'appelle",
-      afterName: ", étudiant en",
-      afterStudy: ". Passionné par la",
-      programming: "programmation",
-      midData: ", la",
-      data: "data",
-      andAI: "et l'",
+      afterName: ",",
+      afterStudy: ". Je conçois des solutions en",
+      programming: "développement full-stack JavaScript et Python",
+      midData: ", en",
+      data: "science des données",
+      andAI: "et en",
       ai: "intelligence artificielle",
-      end: ", j'aime transformer des idées en solutions concrètes.",
+      end: ".",
     },
     intro2: {
       before: "Je m'intéresse également à la",
       dataScience: "science des données",
       mid: ", à",
       dataAnalysis: "l'analyse de données",
-      andAuto: "ainsi qu'à",
+      andAuto: "et à",
       automation: "l'automatisation",
-      end: ", domaines que j'explore avec enthousiasme. J'adore apprendre de nouvelles technologies et relever des défis complexes.",
+      end: ", pour créer des solutions utiles et automatiser les tâches répétitives.",
     },
     conclusion: {
       before: "Soutenir la",
@@ -62,26 +62,26 @@ export const aproposTexts: Record<Language, AproposTexts> = {
   },
   en: {
     name: "HERITIANA Julien",
-    study: "Master's degree at ENI Fianarantsoa",
+    role: "an Artificial Intelligence Engineer",
     intro: {
       before: "My name is",
-      afterName: ", a student in",
-      afterStudy: ". Passionate about",
-      programming: "programming",
+      afterName: ",",
+      afterStudy: ". I build solutions through",
+      programming: "JavaScript and Python full-stack development",
       midData: ",",
-      data: "data",
+      data: "data science",
       andAI: "and",
       ai: "artificial intelligence",
-      end: ", I love turning ideas into concrete solutions.",
+      end: ".",
     },
     intro2: {
       before: "I am also interested in",
       dataScience: "data science",
       mid: ",",
       dataAnalysis: "data analysis",
-      andAuto: "as well as",
+      andAuto: "and",
       automation: "automation",
-      end: ", fields I explore with enthusiasm. I love learning new technologies and tackling complex challenges.",
+      end: ", building useful solutions and automating repetitive tasks.",
     },
     conclusion: {
       before: "Supporting",
@@ -91,26 +91,26 @@ export const aproposTexts: Record<Language, AproposTexts> = {
   },
   de: {
     name: "HERITIANA Julien",
-    study: "Master 2 an der ENI Fianarantsoa",
+    role: "KI-Ingenieur",
     intro: {
       before: "Mein Name ist",
-      afterName: ", Student im",
-      afterStudy: ". Begeistert von",
-      programming: "Programmierung",
+      afterName: ",",
+      afterStudy: ". Ich entwickle Lösungen mit",
+      programming: "Full-Stack-Entwicklung mit JavaScript und Python",
       midData: ",",
-      data: "Daten",
+      data: "Data Science",
       andAI: "und",
       ai: "künstlicher Intelligenz",
-      end: ", verwandle ich gerne Ideen in konkrete Lösungen.",
+      end: ".",
     },
     intro2: {
       before: "Ich interessiere mich auch für",
       dataScience: "Data Science",
       mid: ",",
       dataAnalysis: "Datenanalyse",
-      andAuto: "sowie für",
+      andAuto: "und",
       automation: "Automatisierung",
-      end: ", Bereiche, die ich mit Begeisterung erkunde. Ich lerne gerne neue Technologien und meistere komplexe Herausforderungen.",
+      end: ", um nützliche Lösungen zu entwickeln und wiederkehrende Aufgaben zu automatisieren.",
     },
     conclusion: {
       before: "Unterstützung der",

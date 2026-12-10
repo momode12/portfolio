@@ -85,7 +85,7 @@ const About: React.FC<AboutProps> = () => {
                 whileHover={{ scale: 1.05, y: -2 }}
                 className="px-3 xs:px-4 sm:px-5 py-1.5 xs:py-2 sm:py-2.5 bg-gradient-to-r from-brand-100 to-brand-200 dark:from-brand-900 dark:to-brand-800 text-brand-700 dark:text-brand-300 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 sm:gap-2 shadow-lg border border-brand-200 dark:border-brand-700 cursor-default"
               >
-                <GraduationCap className="w-3.5 h-3.5 xs:w-4 xs:h-4 sm:w-[18px] sm:h-[18px]" /> {texts.badges.student}
+                <GraduationCap className="w-3.5 h-3.5 xs:w-4 xs:h-4 sm:w-[18px] sm:h-[18px]" /> {texts.badges.engineer}
               </motion.span>
 
               <motion.span

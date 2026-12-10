@@ -50,7 +50,7 @@ const Apropos: React.FC<AproposProps> = () => {
                 </span>
                 {texts.intro.afterName}{" "}
                 <span className="font-semibold text-brand-600 dark:text-brand-400">
-                  {texts.study}
+                  {texts.role}
                 </span>
                 {texts.intro.afterStudy}{" "}
                 <span className="font-semibold text-brand-600 dark:text-brand-400">
@@ -61,6 +61,7 @@ const Apropos: React.FC<AproposProps> = () => {
                   {texts.intro.data}
                 </span>{" "}
                 {texts.intro.andAI}
+                {" "}
                 <span className="font-semibold text-brand-600 dark:text-brand-400">
                   {texts.intro.ai}
                 </span>
